@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+@theme {
+  --color-gray-750: #2d2d35;
+  --color-gray-850: #1a1a20;
+  --color-gray-950: #0f0f12;
+}
+
+html, body, #root {
+  height: 100%;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: var(--color-gray-850);
+  color: #e5e7eb;
+}
